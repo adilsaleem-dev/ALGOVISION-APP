@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Tree / Graph Edges -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,36 L36,56 M54,36 L72,56 M36,56 L28,72 M36,56 L44,72 M72,56 L64,72 M72,56 L80,72"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeColor="#38435E" />
+
+    <!-- Root Node (Electric Purple) -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M54,29 a7,7 0 1,0 0.01,0 Z" />
+
+    <!-- Mid Nodes (Cyan & Purple) -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M36,50.5 a5.5,5.5 0 1,0 0.01,0 Z" />
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M72,50.5 a5.5,5.5 0 1,0 0.01,0 Z" />
+
+    <!-- Leaf Nodes -->
+    <path
+        android:fillColor="#EEF2F8"
+        android:pathData="M28,68 a4,4 0 1,0 0.01,0 Z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M44,68 a4,4 0 1,0 0.01,0 Z" />
+    <path
+        android:fillColor="#EEF2F8"
+        android:pathData="M64,68 a4,4 0 1,0 0.01,0 Z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M80,68 a4,4 0 1,0 0.01,0 Z" />
+</vector>
